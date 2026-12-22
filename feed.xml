@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>심플세금랩 — 프리랜서·N잡러 세금·수입 정리 정보 블로그</title>
+    <link>https://ssr3320-a.github.io/</link>
+    <atom:link href="https://ssr3320-a.github.io/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>프리랜서·N잡러를 위한 세금·수입 정리 정보 블로그. 2027년 원천징수 3.3%→2.2% 개정, 5월 종합소득세 경비·미수금·부가세, 13시트 엑셀 세금장부 키트 구성을 정리합니다.</description>
+    <language>ko</language>
+    <lastBuildDate>Tue, 22 Dec 2026 14:00:00 +0900</lastBuildDate>
+    <generator>심플세금랩</generator>
+    <item>
+      <title>2027년 프리랜서 원천징수 3.3% → 2.2%, 언제부터 어떻게 달라지나요? (연 3,000만원 기준 33만원 차이)</title>
+      <link>https://ssr3320-a.github.io/posts/2027-withholding-tax-2-2.html</link>
+      <guid isPermaLink="true">https://ssr3320-a.github.io/posts/2027-withholding-tax-2-2.html</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 +0900</pubDate>
+      <category>원천징수</category>
+      <description>2027년 1월 1일 지급분부터 프리랜서 인적용역 원천징수세율이 3.3%에서 2.2%로 낮아집니다(소득세법 일부개정법률, 법률 제22151호, 2026-12-22 공포). 지급일 기준 적용, 3.3% 유지 예외, 연 3,000만원 기준 33만원 차이와 5월 추가납부 대비법을 정리했습니다.</description>
+    </item>
+    <item>
+      <title>프리랜서 3.3% 뗐다고 세금 끝? 5월 종합소득세 전에 챙겨야 할 3가지 (경비 증빙·미수금·부가세)</title>
+      <link>https://ssr3320-a.github.io/posts/freelancer-tax-expenses-vat.html</link>
+      <guid isPermaLink="true">https://ssr3320-a.github.io/posts/freelancer-tax-expenses-vat.html</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 +0900</pubDate>
+      <category>종합소득세</category>
+      <description>3.3%는 세금을 다 낸 것이 아니라 미리 낸 돈(선납금)입니다. 5월 종합소득세 전에 챙겨야 할 경비 증빙, 미수금·연체 관리, 부가세 과세유형 확인법을 정리하고, 경비가 세금에 미치는 영향을 단순 계산 예시로 살펴봅니다.</description>
+    </item>
+    <item>
+      <title>프리랜서·N잡러 세금장부 엑셀 13시트 구성 소개｜매크로 없는 xlsx, Excel 2016 이상·구글시트 호환</title>
+      <link>https://ssr3320-a.github.io/posts/freelancer-tax-excel-kit.html</link>
+      <guid isPermaLink="true">https://ssr3320-a.github.io/posts/freelancer-tax-excel-kit.html</guid>
+      <pubDate>Tue, 22 Dec 2026 14:00:00 +0900</pubDate>
+      <category>엑셀 키트</category>
+      <description>2027 프리랜서·N잡 세금장부 엑셀 키트의 13개 시트 구성을 시트별로 소개합니다. 매크로 없는 .xlsx, Excel 2016 이상·Google Sheets 호환, 가상 샘플 3종, 패키지 3종(9,000원·19,000원·29,000원)과 구매 전 확인 사항까지 정리했습니다.</description>
+    </item>
+  </channel>
+</rss>
