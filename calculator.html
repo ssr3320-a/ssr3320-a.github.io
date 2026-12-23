@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>3.3% → 2.2% 실수령 비교 계산기 (2027 프리랜서 원천징수) | 심플세금랩</title>
+  <meta name="description" content="2027년 1월 1일 이후 지급분부터 프리랜서 인적용역 원천징수세율이 3.3%에서 2.2%로 낮아집니다. 지급 금액과 입금 예정일만 넣으면 3.3%·2.2% 원천징수와 실수령액, 월·연간 차이를 바로 계산합니다. 무료·회원가입 없음.">
+  <meta name="keywords" content="프리랜서 원천징수 2.2% 계산기, 3.3% 2.2% 실수령 계산기, 2027 원천징수 계산, 프리랜서 실수령액, 원천징수 역산, 3.3% 2.2% 차이">
+  <meta name="robots" content="index, follow">
+  <meta name="author" content="심플세금랩">
+  <meta name="theme-color" content="#1b2a4a">
+  <link rel="canonical" href="https://ssr3320-a.github.io/calculator.html">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <link rel="alternate" type="application/rss+xml" title="심플세금랩 RSS" href="feed.xml">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="심플세금랩">
+  <meta property="og:locale" content="ko_KR">
+  <meta property="og:title" content="3.3% → 2.2% 실수령 비교 계산기 (2027 프리랜서 원천징수)">
+  <meta property="og:description" content="지급 금액과 입금 예정일만 넣으면 2027년 원천징수 3.3%·2.2% 실수령액과 월·연간 차이를 바로 계산합니다. 무료, 설치·회원가입 없음.">
+  <meta property="og:url" content="https://ssr3320-a.github.io/calculator.html">
+  <meta property="og:image" content="https://ssr3320-a.github.io/assets/thumbnail-652x488.png">
+  <meta property="og:image:width" content="652">
+  <meta property="og:image:height" content="488">
+  <meta property="og:image:alt" content="심플세금랩 3.3% → 2.2% 실수령 비교 계산기">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="3.3% → 2.2% 실수령 비교 계산기 (2027 프리랜서 원천징수)">
+  <meta name="twitter:description" content="지급 금액과 입금 예정일만 넣으면 3.3%·2.2% 실수령액과 월·연간 차이를 바로 계산합니다.">
+  <meta name="twitter:image" content="https://ssr3320-a.github.io/assets/thumbnail-652x488.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "WebApplication",
+        "name": "3.3% → 2.2% 실수령 비교 계산기",
+        "url": "https://ssr3320-a.github.io/calculator.html",
+        "applicationCategory": "FinanceApplication",
+        "operatingSystem": "모든 웹 브라우저 (모바일·PC)",
+        "browserRequirements": "자바스크립트 필요",
+        "inLanguage": "ko-KR",
+        "description": "2027년 프리랜서 인적용역 원천징수 3.3% → 2.2% 개정 전후의 원천징수액과 실수령액, 월·연간 차이를 계산하고 실수령액 기준 세전 청구액을 역산하는 무료 도구입니다.",
+        "dateModified": "2026-12-23",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "KRW"
+        },
+        "publisher": {
+          "@type": "Organization",
+          "name": "심플세금랩",
+          "url": "https://ssr3320-a.github.io/"
+        }
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "2027년 원천징수 2.2%는 언제부터 적용되나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "2027년 1월 1일 이후 지급분부터 적용됩니다. 일한 날이 아니라 돈을 받은 날(지급일) 기준입니다. 소득세법 일부개정법률(법률 제22151호, 2026-12-22 공포) 부칙 제16조에 따릅니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2.2%가 적용되면 세금을 덜 내는 건가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "아니요. 2.2%는 미리 떼는 원천징수액만 줄어드는 것이고 최종 종합소득세는 동일합니다. 그만큼 5월 신고 때 환급액이 줄거나 추가납부가 늘어날 수 있습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "2027년에도 3.3%가 유지되는 직종이 있나요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "의료보건 용역, 보험모집인, 방문판매원(후원방문판매원 포함), 음료품 계약배달원은 2027년 1월 1일 이후 지급분에도 3.3%가 유지됩니다. 의료보건 용역의 세부 범위는 대통령령(시행령)에서 정하며 2026년 12월 22일 기준 아직 공포되지 않았습니다."
+            }
+          },
+          {
+            "@type": "Question",
+            "name": "월 300만원을 받으면 3.3%와 2.2% 실수령액 차이는 얼마인가요?",
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "세전 3,000,000원 기준 3.3%는 원천징수 99,000원에 실수령 2,901,000원, 2.2%는 원천징수 66,000원에 실수령 2,934,000원으로 월 33,000원, 연간 396,000원 차이입니다."
+            }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">본문 바로가기</a>
+
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="index.html" aria-label="심플세금랩 홈">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 64 64" xmlns="http://www.w3.org/2000/svg"><rect width="64" height="64" rx="14" fill="#1b2a4a"/><rect x="11" y="36" width="10" height="17" rx="2" fill="#7d9cc9"/><rect x="25" y="26" width="10" height="27" rx="2" fill="#2fb39c"/><rect x="39" y="15" width="10" height="38" rx="2" fill="#e5b04a"/></svg>
+        </span>
+        <span>심플세금랩<small>세금·수입 정리 노트</small></span>
+      </a>
+      <nav class="site-nav" aria-label="주요 메뉴">
+        <a href="index.html">홈</a>
+        <a href="index.html#posts">글 목록</a>
+        <a href="calculator.html" aria-current="page">계산기</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap-wide">
+    <section class="hero" aria-labelledby="calc-title">
+      <p class="hero-eyebrow">심플세금랩 무료 계산기</p>
+      <h1 id="calc-title">3.3% → 2.2%,<br><em>내 실수령액은 얼마나 달라질까요?</em></h1>
+      <p class="hero-desc">받을 금액과 입금(지급) 예정일만 넣으면 2027년 원천징수 개정 전후의 원천징수액과 실수령액, 월·연간 차이를 바로 비교해 드립니다. 모든 계산은 이 브라우저 안에서만 이뤄지고, 입력한 금액은 어디에도 전송·저장되지 않습니다.</p>
+      <div class="hero-chips" aria-label="주요 기능">
+        <span class="hero-chip">3.3% vs 2.2% 나란히 비교</span>
+        <span class="hero-chip">지급일 자동 판정</span>
+        <span class="hero-chip">실수령액 → 청구액 역산</span>
+        <span class="hero-chip">예외 직종 반영</span>
+      </div>
+    </section>
+
+    <section class="calc-app" aria-labelledby="calculator-heading">
+      <h2 id="calculator-heading" class="visually-hidden">원천징수 실수령 비교 계산기</h2>
+
+      <div class="calc-tabs" role="tablist" aria-label="계산 방향">
+        <button type="button" class="calc-tab" id="tabForward" role="tab" aria-selected="true" aria-controls="calcPanel" data-mode="forward">지급액 → 실수령액</button>
+        <button type="button" class="calc-tab" id="tabReverse" role="tab" aria-selected="false" aria-controls="calcPanel" data-mode="reverse">실수령액 → 청구액 (역산)</button>
+      </div>
+
+      <div id="calcPanel" role="tabpanel" aria-labelledby="tabForward">
+        <div class="calc-layout">
+          <div class="calc-inputs">
+            <div class="calc-field">
+              <label class="calc-label" id="amountLabel" for="amountInput">지급 금액 <small>(세전)</small></label>
+              <div class="calc-amount-row">
+                <input class="calc-input" id="amountInput" type="text" inputmode="numeric" autocomplete="off" spellcheck="false" value="3,000,000" aria-describedby="amountHint">
+                <span class="calc-unit" aria-hidden="true">원</span>
+              </div>
+              <div class="calc-quick" id="quickButtons" role="group" aria-label="금액 빠른 조정">
+                <button type="button" data-add="100000">+10만</button>
+                <button type="button" data-add="500000">+50만</button>
+                <button type="button" data-add="1000000">+100만</button>
+                <button type="button" data-reset="3000000">초기화</button>
+              </div>
+              <p class="calc-hint" id="amountHint">거래처에서 지급받는 세전 금액을 넣으면 3.3%와 2.2% 원천징수 후 실수령액을 나란히 비교합니다.</p>
+            </div>
+
+            <div class="calc-field">
+              <span class="calc-label" id="payDateLabel">입금(지급) 예정일</span>
+              <div class="calc-options" role="radiogroup" aria-labelledby="payDateLabel">
+                <label class="calc-option">
+                  <input type="radio" name="payDate" value="before">
+                  <span class="calc-option-text">
+                    <strong>2026-12-31 이전 지급</strong>
+                    <small>3.3% 적용 · 소득세 3% + 지방소득세 0.3%</small>
+                  </span>
+                </label>
+                <label class="calc-option">
+                  <input type="radio" name="payDate" value="after" checked>
+                  <span class="calc-option-text">
+                    <strong>2027-01-01 이후 지급</strong>
+                    <small>2.2% 적용 · 소득세 2% + 지방소득세 0.2%</small>
+                  </span>
+                </label>
+              </div>
+              <div class="calc-date-row">
+                <label for="payDateInput">또는 실제 입금일로 자동 판정</label>
+                <input type="date" id="payDateInput" min="2000-01-01" max="2100-12-31">
+              </div>
+              <p class="calc-hint is-verdict" id="dateVerdict">2027-01-01 이후 지급 → 2.2% 적용</p>
+            </div>
+
+            <div class="calc-field">
+              <span class="calc-label" id="incomeTypeLabel">소득 유형</span>
+              <div class="calc-options" role="radiogroup" aria-labelledby="incomeTypeLabel">
+                <label class="calc-option">
+                  <input type="radio" name="incomeType" value="general" checked>
+                  <span class="calc-option-text">
+                    <strong>일반 인적용역 프리랜서</strong>
+                    <small>2027-01-01 이후 지급분부터 2.2% 적용</small>
+                  </span>
+                </label>
+                <label class="calc-option">
+                  <input type="radio" name="incomeType" value="exception">
+                  <span class="calc-option-text">
+                    <strong>예외 직종 (2027년에도 3.3% 유지)</strong>
+                    <small>의료보건 용역 · 보험모집인 · 방문판매원 · 음료품 계약배달원</small>
+                  </span>
+                </label>
+              </div>
+              <div class="calc-select-wrap" id="exceptionWrap" hidden>
+                <label for="exceptionKind">예외 직종 선택</label>
+                <select id="exceptionKind">
+                  <option value="medical">의료보건 용역</option>
+                  <option value="insurance">보험모집인</option>
+                  <option value="door">방문판매원(후원방문판매원 포함)</option>
+                  <option value="beverage">음료품 계약배달원</option>
+                </select>
+                <p class="calc-hint" id="exceptionHint">의료보건 용역의 세부 범위는 대통령령(시행령)에서 정하며, 2026-12-22 기준 아직 공포되지 않았습니다. 시행령 공포 후 범위를 다시 확인하세요.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results" aria-live="polite">
+            <div class="calc-results-head">
+              <h3 class="calc-results-title" id="resultTitle">비교 결과</h3>
+              <p class="calc-results-caption" id="resultCaption">지급액 3,000,000원 기준</p>
+            </div>
+
+            <div class="calc-applied is-22" id="appliedBanner">내 조건: 2027-01-01 이후 지급 · 일반 인적용역 → 2.2% 적용</div>
+
+            <div class="calc-compare">
+              <article class="calc-col" id="col33">
+                <div class="calc-col-head">
+                  <h3>3.3% 원천징수</h3>
+                  <span class="calc-badge" id="badge33" hidden>내 조건</span>
+                </div>
+                <p class="calc-col-sub" id="sub33">2026-12-31 이전 지급</p>
+                <dl>
+                  <div class="calc-row is-gross"><dt id="dtGross33">세전 금액</dt><dd id="v33Gross">3,000,000원</dd></div>
+                  <div class="calc-row"><dt>소득세 (3%)</dt><dd id="v33Income">90,000원</dd></div>
+                  <div class="calc-row"><dt>지방소득세 (0.3%)</dt><dd id="v33Local">9,000원</dd></div>
+                  <div class="calc-row is-withholding"><dt>원천징수 합계</dt><dd id="v33Total">99,000원</dd></div>
+                  <div class="calc-row is-net"><dt>실수령액</dt><dd id="v33Net">2,901,000원</dd></div>
+                </dl>
+              </article>
+
+              <article class="calc-col is-applied" id="col22">
+                <div class="calc-col-head">
+                  <h3>2.2% 원천징수</h3>
+                  <span class="calc-badge" id="badge22">내 조건</span>
+                </div>
+                <p class="calc-col-sub" id="sub22">2027-01-01 이후 지급</p>
+                <dl>
+                  <div class="calc-row is-gross"><dt id="dtGross22">세전 금액</dt><dd id="v22Gross">3,000,000원</dd></div>
+                  <div class="calc-row"><dt>소득세 (2%)</dt><dd id="v22Income">60,000원</dd></div>
+                  <div class="calc-row"><dt>지방소득세 (0.2%)</dt><dd id="v22Local">6,000원</dd></div>
+                  <div class="calc-row is-withholding"><dt>원천징수 합계</dt><dd id="v22Total">66,000원</dd></div>
+                  <div class="calc-row is-net"><dt>실수령액</dt><dd id="v22Net">2,934,000원</dd></div>
+                </dl>
+              </article>
+            </div>
+
+            <div class="calc-diff">
+              <div class="calc-diff-item">
+                <span id="diffLabel1">월 현금흐름 차이</span>
+                <strong id="diffValue1">+33,000원</strong>
+              </div>
+              <div class="calc-diff-item">
+                <span id="diffLabel2">연간(12개월 기준) 차이</span>
+                <strong id="diffValue2">+396,000원</strong>
+              </div>
+            </div>
+            <p class="calc-note" id="diffNote">2.2% 적용 시 매달 실수령이 <strong>33,000원</strong> 늘어나는 단순 차이입니다. 2.2%는 미리 떼는 세금이 줄어드는 것이며, 최종 종합소득세는 별도입니다.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="article-body calc-info" aria-labelledby="criteria-title">
+      <h2 id="criteria-title">계산 기준과 꼭 확인할 점</h2>
+
+      <div class="callout callout-info">
+        <p><span class="callout-title">법률 근거</span><strong>소득세법 일부개정법률(법률 제22151호, 2026-12-22 공포)</strong>에 따라 <strong>2027년 1월 1일 이후 지급분</strong>부터 인적용역 사업소득의 원천징수세율이 3.3%(소득세 3% + 지방소득세 0.3%)에서 2.2%(소득세 2% + 지방소득세 0.2%)로 낮아집니다. 적용 기준은 일한 날이 아니라 <strong>돈을 받은 날(지급일)</strong>입니다(부칙 제16조).</p>
+      </div>
+
+      <div class="callout callout-tip">
+        <p><span class="callout-title">2027년에도 3.3%가 유지되는 예외 직종</span>의료보건 용역, 보험모집인, 방문판매원(후원방문판매원 포함), 음료품 계약배달원은 2027년 1월 1일 이후 지급분에도 3.3%가 유지됩니다. <strong>의료보건 용역의 세부 범위는 대통령령(시행령)에서 정하는데, 2026년 12월 22일 기준 시행령은 아직 공포되지 않았습니다.</strong> 시행령이 공포되면 적용 범위를 다시 확인하세요.</p>
+      </div>
+
+      <div class="callout callout-warn">
+        <p><span class="callout-title">세금 감면이 아닙니다</span>2.2%는 ‘세금이 줄어드는 것’이 아니라 <strong>‘미리 떼는 돈(원천징수)’이 줄어드는 것</strong>입니다. 최종 종합소득세는 1년치 수입·경비·소득공제로 정해지므로 동일하고, 미리 낸 세금이 줄어든 만큼 <strong>2028년 5월 종합소득세 신고 때 환급액이 줄거나 추가납부가 늘어날 수 있습니다.</strong> 줄어드는 차이(1.1%p)는 따로 모아두는 것이 안전합니다.</p>
+      </div>
+
+      <h3>계산 방식</h3>
+      <div class="formula">
+        <span>소득세 = 지급액 × 3% 또는 2% → 10원 미만 절사</span>
+        <span>지방소득세 = 소득세 × 10% → 10원 미만 절사</span>
+        <span>원천징수 합계 = 소득세 + 지방소득세</span>
+        <span>실수령액 = 지급액 − 원천징수 합계</span>
+      </div>
+      <p class="table-note">※ 역산(실수령액 → 청구액)은 ‘실수령액 = 지급액 − 원천징수 합계’가 되도록 세전 금액을 10원 단위로 구해 돌려줍니다. 계산 예시: 세전 3,000,000원 → 3.3% 원천징수 99,000원·실수령 2,901,000원 / 2.2% 원천징수 66,000원·실수령 2,934,000원. 월 차이 33,000원, 연간(12개월) 차이 396,000원.</p>
+
+      <div class="callout callout-summary">
+        <p><span class="callout-title">참고용 계산 도구입니다</span>이 페이지는 일반적인 인적용역 원천징수 세율을 단순 계산해 비교하는 <strong>참고용 도구</strong>이며, 세무 자문이나 세금 신고·환급 대리·세무 상담이 아닙니다. 외국인 프로선수(20%, 지방소득세 포함 22%)처럼 다른 세율이 적용되는 경우 등은 다루지 않습니다. 개별 상황은 세무 전문가와 상담하고, 신고 전에는 국세청 홈택스와 최신 법령을 확인하세요.</p>
+      </div>
+
+      <h2 id="faq-title">자주 묻는 질문</h2>
+      <div class="calc-faq">
+        <div class="faq">
+          <p class="q">Q. 2027년 원천징수 2.2%는 언제부터 적용되나요?</p>
+          <p class="a">A. 2027년 1월 1일 이후 지급분부터입니다. 일한 날이 아니라 돈을 받은 날(지급일) 기준이에요. 2026년 12월에 일했어도 2027년 1월에 입금받으면 2.2%이고, 2027년 1월에 일했어도 2026년 12월에 먼저 받았다면 3.3%입니다.</p>
+        </div>
+        <div class="faq">
+          <p class="q">Q. 2.2%가 적용되면 세금을 덜 내는 건가요?</p>
+          <p class="a">A. 아니요. 2.2%는 미리 떼는 원천징수액만 줄어드는 것이고 최종 종합소득세는 동일합니다. 그만큼 5월 신고 때 환급액이 줄거나 추가납부가 늘어날 수 있어요.</p>
+        </div>
+        <div class="faq">
+          <p class="q">Q. 2027년에도 3.3%가 유지되는 직종이 있나요?</p>
+          <p class="a">A. 의료보건 용역, 보험모집인, 방문판매원(후원방문판매원 포함), 음료품 계약배달원은 2027년에도 3.3%가 유지됩니다. 의료보건 용역의 세부 범위는 시행령에서 정하며, 2026년 12월 22일 기준 아직 공포되지 않았습니다.</p>
+        </div>
+        <div class="faq">
+          <p class="q">Q. 월 300만원을 받으면 3.3%와 2.2% 차이가 얼마인가요?</p>
+          <p class="a">A. 세전 3,000,000원 기준 3.3%는 원천징수 99,000원·실수령 2,901,000원, 2.2%는 원천징수 66,000원·실수령 2,934,000원으로 월 33,000원, 연간(12개월) 396,000원 차이입니다.</p>
+        </div>
+      </div>
+
+      <aside class="disclaimer" aria-label="면책 및 개인정보 안내">
+        <p>※ 이 계산기는 2026년 12월 22일 공포된 소득세법 일부개정법률(법률 제22151호) 및 공개된 국세청·법령 자료를 토대로 만든 일반 정보·참고용 도구이며, 세무 자문이나 신고 대행이 아닙니다. 세율·공제·시행령은 개정될 수 있으므로 신고 전 국세청 홈택스와 최신 법령을 확인하시고, 개별 상황은 세무 전문가와 상담하세요.</p>
+        <p>※ 입력한 금액과 날짜는 브라우저 안에서만 계산에 쓰이며 서버로 전송·저장되지 않습니다. 외부 추적 스크립트나 광고를 넣지 않았습니다.</p>
+        <p>※ 이 페이지는 AI의 도움을 받아 초안을 작성하고 운영자가 내용을 확인해 발행했습니다.</p>
+      </aside>
+    </section>
+
+    <nav class="post-nav" aria-label="관련 글">
+      <a class="prev" href="index.html">
+        <span class="nav-label">심플세금랩</span>
+        ← 홈으로
+      </a>
+      <a class="next" href="posts/2027-withholding-tax-2-2.html">
+        <span class="nav-label">1편 · 원천징수 개정 해설</span>
+        2027년 원천징수 3.3% → 2.2%, 언제부터 어떻게 달라지나요? →
+      </a>
+    </nav>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <p class="footer-brand">심플세금랩</p>
+      <p>프리랜서·N잡러를 위한 세금·수입 정리 정보 블로그</p>
+      <nav class="footer-links" aria-label="글 목록">
+        <a href="index.html">홈</a>
+        <a href="calculator.html">무료 2.2% 계산기</a>
+        <a href="posts/2027-withholding-tax-2-2.html">1편 · 원천징수 3.3% → 2.2%</a>
+        <a href="posts/freelancer-tax-expenses-vat.html">2편 · 경비 증빙·미수금·부가세</a>
+        <a href="posts/freelancer-tax-excel-kit.html">3편 · 세금장부 엑셀 13시트</a>
+        <a href="feed.xml">RSS</a>
+      </nav>
+      <p class="footer-copy">© 2026 심플세금랩. 이 계산기는 참고용 도구이며 세무 자문·신고 대행이 아닙니다.</p>
+    </div>
+  </footer>
+
+  <script>
+  (function () {
+    'use strict';
+
+    /* ── 계산 핵심 로직 (순수 함수, 외부 전송 없음) ─────────────
+       원천징수 계산 순서: 소득세(지급액×3% 또는 2%) → 10원 미만 절사
+       → 지방소득세(소득세×10%) → 10원 미만 절사 → 합계
+    ------------------------------------------------------------ */
+    var RATES = {
+      '3.3': { key: '3.3', incomePct: 3, label: '3.3%' },
+      '2.2': { key: '2.2', incomePct: 2, label: '2.2%' }
+    };
+
+    function floor10(n) {
+      return Math.floor(n / 10) * 10;
+    }
+
+    function withhold(gross, rateKey) {
+      var pct = RATES[rateKey].incomePct;
+      var income = floor10(Math.floor(gross * pct / 100));
+      var local = floor10(Math.floor(income / 10)); /* 소득세의 10% → 10원 미만 절사 */
+      var total = income + local;
+      return { income: income, local: local, total: total, net: gross - total };
+    }
+
+    function grossForNet(targetNet, rateKey) {
+      var target = floor10(Math.max(0, targetNet));
+      if (target <= 0) {
+        return { gross: 0, income: 0, local: 0, total: 0, net: 0 };
+      }
+      var loSteps = target / 10;
+      var hiSteps = Math.ceil(target * 1.3 / 10) + 100;
+      while (withhold(hiSteps * 10, rateKey).net < target) {
+        hiSteps = hiSteps * 2;
+      }
+      while (loSteps < hiSteps) {
+        var mid = Math.floor((loSteps + hiSteps) / 2);
+        if (withhold(mid * 10, rateKey).net >= target) {
+          hiSteps = mid;
+        } else {
+          loSteps = mid + 1;
+        }
+      }
+      var guess = loSteps * 10;
+      /* 원천징수 경계에서 실수령액이 잠깐 내려가는 구간이 있을 수 있어 주변을 다시 확인 */
+      var start = Math.max(0, guess - 200);
+      for (var x = start; x <= guess + 200; x += 10) {
+        if (withhold(x, rateKey).net >= target) {
+          var w = withhold(x, rateKey);
+          return { gross: x, income: w.income, local: w.local, total: w.total, net: w.net };
+        }
+      }
+      var wg = withhold(guess, rateKey);
+      return { gross: guess, income: wg.income, local: wg.local, total: wg.total, net: wg.net };
+    }
+
+    window.SimpleTaxCalc = {
+      RATES: RATES,
+      withhold: withhold,
+      grossForNet: grossForNet
+    };
+
+    /* ── 화면 연결 ──────────────────────────────────────────── */
+    var fmt = new Intl.NumberFormat('ko-KR');
+
+    function won(n) {
+      return fmt.format(n) + '원';
+    }
+
+    function $(id) {
+      return document.getElementById(id);
+    }
+
+    var amountInput = $('amountInput');
+    var amountLabel = $('amountLabel');
+    var amountHint = $('amountHint');
+    var quickButtons = $('quickButtons');
+    var payDateInput = $('payDateInput');
+    var dateVerdict = $('dateVerdict');
+    var exceptionWrap = $('exceptionWrap');
+    var exceptionKind = $('exceptionKind');
+    var exceptionHint = $('exceptionHint');
+    var tabs = Array.prototype.slice.call(document.querySelectorAll('.calc-tab'));
+    var calcPanel = $('calcPanel');
+
+    var resultTitle = $('resultTitle');
+    var resultCaption = $('resultCaption');
+    var appliedBanner = $('appliedBanner');
+    var col33 = $('col33');
+    var col22 = $('col22');
+    var badge33 = $('badge33');
+    var badge22 = $('badge22');
+    var sub33 = $('sub33');
+    var sub22 = $('sub22');
+    var dtGross33 = $('dtGross33');
+    var dtGross22 = $('dtGross22');
+    var diffLabel1 = $('diffLabel1');
+    var diffLabel2 = $('diffLabel2');
+    var diffValue1 = $('diffValue1');
+    var diffValue2 = $('diffValue2');
+    var diffNote = $('diffNote');
+
+    var state = {
+      mode: 'forward',
+      amount: 3000000,
+      payDate: 'after',
+      incomeType: 'general',
+      exceptionKind: 'medical'
+    };
+
+    var MAX_AMOUNT = 999999999999;
+
+    function parseAmount(str) {
+      var digits = String(str).replace(/[^0-9]/g, '');
+      digits = digits.replace(/^0+(?=\d)/, '');
+      if (digits.length > 12) {
+        digits = digits.slice(0, 12);
+      }
+      return digits ? parseInt(digits, 10) : 0;
+    }
+
+    function formatInput() {
+      var raw = amountInput.value;
+      var caret = amountInput.selectionStart == null ? raw.length : amountInput.selectionStart;
+      var digitsBefore = raw.slice(0, caret).replace(/[^0-9]/g, '').length;
+      var value = parseAmount(raw);
+      amountInput.value = value ? fmt.format(value) : '';
+      var pos = 0;
+      var count = 0;
+      var text = amountInput.value;
+      while (pos < text.length && count < digitsBefore) {
+        if (/[0-9]/.test(text.charAt(pos))) {
+          count++;
+        }
+        pos++;
+      }
+      try {
+        amountInput.setSelectionRange(pos, pos);
+      } catch (e) { /* noop */ }
+      state.amount = value;
+    }
+
+    function setAmount(value) {
+      value = Math.max(0, Math.min(MAX_AMOUNT, Math.floor(value)));
+      state.amount = value;
+      amountInput.value = value ? fmt.format(value) : '';
+    }
+
+    function currentRateKey() {
+      if (state.incomeType === 'exception') {
+        return '3.3';
+      }
+      return state.payDate === 'after' ? '2.2' : '3.3';
+    }
+
+    function updateDateVerdict() {
+      if (payDateInput.value) {
+        var shown = payDateInput.value.replace(/-/g, '.');
+        dateVerdict.textContent = shown + ' 지급 → ' +
+          (state.payDate === 'after' ? '2027-01-01 이후 · 2.2% 적용' : '2026-12-31 이전 · 3.3% 적용') +
+          (state.incomeType === 'exception' ? ' (예외 직종은 3.3% 유지)' : '');
+      } else {
+        dateVerdict.textContent = state.payDate === 'after'
+          ? '2027-01-01 이후 지급 → 2.2% 적용'
+          : '2026-12-31 이전 지급 → 3.3% 적용';
+      }
+    }
+
+    function updateExceptionHint() {
+      var key = exceptionKind.value;
+      if (key === 'medical') {
+        exceptionHint.textContent = '의료보건 용역의 세부 범위는 대통령령(시행령)에서 정하며, 2026-12-22 기준 아직 공포되지 않았습니다. 시행령 공포 후 범위를 다시 확인하세요.';
+      } else {
+        exceptionHint.textContent = '선택한 직종은 2027년 1월 1일 이후 지급분에도 3.3%가 유지됩니다.';
+      }
+    }
+
+    function paintColumn(prefix, r) {
+      $('v' + prefix + 'Gross').textContent = won(r.gross);
+      $('v' + prefix + 'Income').textContent = won(r.income);
+      $('v' + prefix + 'Local').textContent = won(r.local);
+      $('v' + prefix + 'Total').textContent = won(r.total);
+      $('v' + prefix + 'Net').textContent = won(r.net);
+    }
+
+    function update() {
+      var amount = state.amount;
+      var mode = state.mode;
+      var appliedKey = currentRateKey();
+      var isException = state.incomeType === 'exception';
+      var isReverse = mode === 'reverse';
+
+      /* 입력 라벨·안내 */
+      if (isReverse) {
+        amountLabel.innerHTML = '원하는 실수령액 <small>(세후)</small>';
+        amountHint.textContent = '실제로 받고 싶은 금액을 넣으면, 그 금액을 받기 위해 청구해야 할 세전 금액을 3.3%와 2.2% 각각으로 역산합니다.';
+        dtGross33.textContent = '청구할 세전 금액';
+        dtGross22.textContent = '청구할 세전 금액';
+        resultTitle.textContent = '역산 결과';
+        resultCaption.textContent = '실수령 ' + won(amount) + ' 기준';
+        sub33.textContent = '3.3% 기준 역산';
+        sub22.textContent = '2.2% 기준 역산';
+      } else {
+        amountLabel.innerHTML = '지급 금액 <small>(세전)</small>';
+        amountHint.textContent = '거래처에서 지급받는 세전 금액을 넣으면 3.3%와 2.2% 원천징수 후 실수령액을 나란히 비교합니다.';
+        dtGross33.textContent = '세전 금액';
+        dtGross22.textContent = '세전 금액';
+        resultTitle.textContent = '비교 결과';
+        resultCaption.textContent = '지급액 ' + won(amount) + ' 기준';
+        sub33.textContent = '2026-12-31 이전 지급';
+        sub22.textContent = '2027-01-01 이후 지급';
+      }
+
+      /* 계산 */
+      var r33, r22;
+      if (isReverse) {
+        r33 = grossForNet(amount, '3.3');
+        r22 = grossForNet(amount, '2.2');
+      } else {
+        r33 = Object.assign({ gross: amount }, withhold(amount, '3.3'));
+        r22 = Object.assign({ gross: amount }, withhold(amount, '2.2'));
+      }
+      paintColumn('33', r33);
+      paintColumn('22', r22);
+
+      /* 내 조건 강조 */
+      col33.classList.toggle('is-applied', appliedKey === '3.3');
+      col22.classList.toggle('is-applied', appliedKey === '2.2');
+      badge33.hidden = appliedKey !== '3.3';
+      badge22.hidden = appliedKey !== '2.2';
+
+      var applied = appliedKey === '3.3' ? r33 : r22;
+      appliedBanner.className = 'calc-applied' +
+        (isException ? ' is-ex' : (appliedKey === '2.2' ? ' is-22' : ''));
+
+      var outcome;
+      if (isReverse) {
+        outcome = '실수령 ' + won(amount) + '을 받으려면 세전 ' + won(applied.gross) + ' 청구 (원천징수 ' + won(applied.total) + ')';
+      } else {
+        outcome = '원천징수 ' + won(applied.total) + ' · 실수령 ' + won(applied.net);
+      }
+
+      if (isException) {
+        var kindLabel = exceptionKind.options[exceptionKind.selectedIndex].textContent;
+        appliedBanner.textContent = '내 조건: 예외 직종(' + kindLabel + ') → 지급일과 관계없이 3.3% 유지 · ' + outcome;
+      } else if (appliedKey === '2.2') {
+        appliedBanner.textContent = '내 조건: 2027-01-01 이후 지급 · 일반 인적용역 → 2.2% 적용 · ' + outcome;
+      } else {
+        appliedBanner.textContent = '내 조건: 2026-12-31 이전 지급 · 일반 인적용역 → 3.3% 적용 · ' + outcome;
+      }
+
+      /* 차이 영역 */
+      if (isReverse) {
+        var grossDiff = r33.gross - r22.gross;
+        var yearGrossDiff = grossDiff * 12;
+        diffLabel1.textContent = '2.2% 기준 청구액 차이';
+        diffLabel2.textContent = '연간(12개월 기준) 차이';
+        diffValue1.textContent = grossDiff === 0 ? '0원' : fmt.format(Math.abs(grossDiff)) + '원 ' + (grossDiff > 0 ? '적음' : '많음');
+        diffValue2.textContent = yearGrossDiff === 0 ? '0원' : fmt.format(Math.abs(yearGrossDiff)) + '원 ' + (yearGrossDiff > 0 ? '적음' : '많음');
+        diffValue1.classList.toggle('is-zero', grossDiff === 0);
+        diffValue2.classList.toggle('is-zero', yearGrossDiff === 0);
+        diffNote.innerHTML = isException
+          ? '선택한 <strong>예외 직종은 2.2% 적용 대상이 아니므로</strong> 내 조건에는 2.2% 기준 청구액이 적용되지 않습니다. 위 비교표의 2.2% 열은 일반 인적용역 기준 참고값입니다.'
+          : '같은 실수령액을 받으려면 2.2% 기준으로는 세전 청구액이 <strong>' + fmt.format(Math.abs(grossDiff)) + '원</strong> 적어도 됩니다. 청구액은 10원 단위로 계산했습니다.';
+      } else {
+        var netDiff = r22.net - r33.net;
+        var yearNetDiff = netDiff * 12;
+        diffLabel1.textContent = '월 현금흐름 차이';
+        diffLabel2.textContent = '연간(12개월 기준) 차이';
+        diffValue1.textContent = netDiff === 0 ? '0원' : (netDiff > 0 ? '+' : '-') + fmt.format(Math.abs(netDiff)) + '원';
+        diffValue2.textContent = yearNetDiff === 0 ? '0원' : (yearNetDiff > 0 ? '+' : '-') + fmt.format(Math.abs(yearNetDiff)) + '원';
+        diffValue1.classList.toggle('is-zero', netDiff === 0);
+        diffValue2.classList.toggle('is-zero', yearNetDiff === 0);
+        diffNote.innerHTML = isException
+          ? '선택한 <strong>예외 직종은 2.2% 적용 대상이 아니므로</strong> 내 조건의 차이는 0원입니다. 위 비교표의 2.2% 열과 차이 금액은 일반 인적용역 기준 참고값입니다.'
+          : '2.2% 적용 시 매달 실수령이 <strong>' + fmt.format(Math.abs(netDiff)) + '원</strong> 늘어나는 단순 차이입니다. 2.2%는 미리 떼는 세금이 줄어드는 것이며, 최종 종합소득세는 별도입니다.';
+      }
+
+      updateDateVerdict();
+    }
+
+    /* 이벤트 */
+    amountInput.addEventListener('input', function () {
+      formatInput();
+      update();
+    });
+    amountInput.addEventListener('blur', function () {
+      if (!amountInput.value) {
+        setAmount(0);
+        update();
+      }
+    });
+
+    quickButtons.addEventListener('click', function (e) {
+      var btn = e.target.closest('button');
+      if (!btn) {
+        return;
+      }
+      if (btn.hasAttribute('data-add')) {
+        var add = parseInt(btn.getAttribute('data-add'), 10);
+        setAmount(state.amount + add);
+        update();
+      } else if (btn.hasAttribute('data-reset')) {
+        setAmount(parseInt(btn.getAttribute('data-reset'), 10));
+        update();
+      }
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="payDate"]'), function (el) {
+      el.addEventListener('change', function () {
+        if (el.checked) {
+          state.payDate = el.value;
+          payDateInput.value = '';
+          update();
+        }
+      });
+    });
+
+    payDateInput.addEventListener('change', function () {
+      if (!payDateInput.value) {
+        update();
+        return;
+      }
+      state.payDate = payDateInput.value >= '2027-01-01' ? 'after' : 'before';
+      var radio = document.querySelector('input[name="payDate"][value="' + state.payDate + '"]');
+      if (radio) {
+        radio.checked = true;
+      }
+      update();
+    });
+
+    Array.prototype.forEach.call(document.querySelectorAll('input[name="incomeType"]'), function (el) {
+      el.addEventListener('change', function () {
+        if (el.checked) {
+          state.incomeType = el.value;
+          exceptionWrap.hidden = state.incomeType !== 'exception';
+          update();
+        }
+      });
+    });
+
+    exceptionKind.addEventListener('change', function () {
+      state.exceptionKind = exceptionKind.value;
+      updateExceptionHint();
+      update();
+    });
+
+    tabs.forEach(function (tab, index) {
+      tab.addEventListener('click', function () {
+        state.mode = tab.getAttribute('data-mode');
+        tabs.forEach(function (t) {
+          t.setAttribute('aria-selected', t === tab ? 'true' : 'false');
+        });
+        calcPanel.setAttribute('aria-labelledby', tab.id);
+        update();
+      });
+      tab.addEventListener('keydown', function (e) {
+        if (e.key !== 'ArrowRight' && e.key !== 'ArrowLeft') {
+          return;
+        }
+        e.preventDefault();
+        var step = e.key === 'ArrowRight' ? 1 : tabs.length - 1;
+        var next = tabs[(index + step) % tabs.length];
+        next.focus();
+        next.click();
+      });
+    });
+
+    /* 초기화 */
+    setAmount(3000000);
+    exceptionWrap.hidden = true;
+    updateExceptionHint();
+    update();
+  })();
+  </script>
+</body>
+</html>

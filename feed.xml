@@ -6,8 +6,16 @@
     <atom:link href="https://ssr3320-a.github.io/feed.xml" rel="self" type="application/rss+xml"/>
     <description>프리랜서·N잡러를 위한 세금·수입 정리 정보 블로그. 2027년 원천징수 3.3%→2.2% 개정, 5월 종합소득세 경비·미수금·부가세, 13시트 엑셀 세금장부 키트 구성을 정리합니다.</description>
     <language>ko</language>
-    <lastBuildDate>Tue, 22 Dec 2026 14:00:00 +0900</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 20:30:00 +0900</lastBuildDate>
     <generator>심플세금랩</generator>
+    <item>
+      <title>무료 공개: 3.3% → 2.2% 실수령 비교 계산기 (2027 프리랜서 원천징수)</title>
+      <link>https://ssr3320-a.github.io/calculator.html</link>
+      <guid isPermaLink="true">https://ssr3320-a.github.io/calculator.html</guid>
+      <pubDate>Wed, 23 Dec 2026 20:30:00 +0900</pubDate>
+      <category>계산기</category>
+      <description>지급 금액과 입금 예정일만 넣으면 2027년 원천징수 3.3%·2.2%의 원천징수액과 실수령액, 월·연간 차이를 바로 비교합니다. 실수령액 기준 청구액 역산과 예외 직종(의료보건 용역·보험모집인·방문판매원·음료품 계약배달원) 반영, 모든 계산은 브라우저 안에서만 처리됩니다.</description>
+    </item>
     <item>
       <title>2027년 프리랜서 원천징수 3.3% → 2.2%, 언제부터 어떻게 달라지나요? (연 3,000만원 기준 33만원 차이)</title>
       <link>https://ssr3320-a.github.io/posts/2027-withholding-tax-2-2.html</link>
