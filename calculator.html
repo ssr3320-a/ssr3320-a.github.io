@@ -603,6 +603,10 @@
       if (isReverse) {
         var grossDiff = r33.gross - r22.gross;
         var yearGrossDiff = grossDiff * 12;
+        if (isException) {
+          grossDiff = 0;
+          yearGrossDiff = 0;
+        }
         diffLabel1.textContent = '2.2% 기준 청구액 차이';
         diffLabel2.textContent = '연간(12개월 기준) 차이';
         diffValue1.textContent = grossDiff === 0 ? '0원' : fmt.format(Math.abs(grossDiff)) + '원 ' + (grossDiff > 0 ? '적음' : '많음');
@@ -615,6 +619,10 @@
       } else {
         var netDiff = r22.net - r33.net;
         var yearNetDiff = netDiff * 12;
+        if (isException) {
+          netDiff = 0;
+          yearNetDiff = 0;
+        }
         diffLabel1.textContent = '월 현금흐름 차이';
         diffLabel2.textContent = '연간(12개월 기준) 차이';
         diffValue1.textContent = netDiff === 0 ? '0원' : (netDiff > 0 ? '+' : '-') + fmt.format(Math.abs(netDiff)) + '원';
@@ -622,7 +630,7 @@
         diffValue1.classList.toggle('is-zero', netDiff === 0);
         diffValue2.classList.toggle('is-zero', yearNetDiff === 0);
         diffNote.innerHTML = isException
-          ? '선택한 <strong>예외 직종은 2.2% 적용 대상이 아니므로</strong> 내 조건의 차이는 0원입니다. 위 비교표의 2.2% 열과 차이 금액은 일반 인적용역 기준 참고값입니다.'
+          ? '선택한 <strong>예외 직종은 2.2% 적용 대상이 아니므로</strong> 내 조건의 차이는 0원입니다. 위 비교표의 2.2% 열은 일반 인적용역 기준 참고값입니다.'
           : '2.2% 적용 시 매달 실수령이 <strong>' + fmt.format(Math.abs(netDiff)) + '원</strong> 늘어나는 단순 차이입니다. 2.2%는 미리 떼는 세금이 줄어드는 것이며, 최종 종합소득세는 별도입니다.';
       }
 
