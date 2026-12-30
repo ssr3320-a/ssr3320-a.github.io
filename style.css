@@ -693,6 +693,101 @@ figcaption {
   vertical-align: 1px;
 }
 
+/* ── 구매 전환 CTA (크몽 엑셀 키트) ─────────── */
+.buy-cta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 14px 24px;
+  margin: 1.8em 0;
+  padding: 20px 24px;
+  border: 1px solid #e6cf9a;
+  border-radius: 16px;
+  background: linear-gradient(135deg, #fffaf0 0%, #fdf4e3 55%, #f3f8fb 100%);
+  box-shadow: 0 6px 18px rgba(27, 42, 74, 0.06);
+  font-size: 0.95rem;
+  line-height: 1.65;
+}
+
+.buy-cta-text {
+  flex: 1 1 320px;
+  min-width: 0;
+}
+
+.buy-cta-badge {
+  display: inline-block;
+  margin-bottom: 6px;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--gold);
+  color: #fff;
+  font-size: 0.76rem;
+  font-weight: 800;
+  letter-spacing: 0.01em;
+}
+
+.buy-cta .buy-cta-title {
+  margin: 0 0 4px;
+  font-size: 1.08rem;
+  font-weight: 800;
+  line-height: 1.45;
+  letter-spacing: -0.01em;
+  color: var(--navy);
+}
+
+.buy-cta .buy-cta-desc {
+  margin: 0;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--ink-soft);
+}
+
+.buy-cta-actions {
+  flex: 0 1 auto;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 6px;
+}
+
+.buy-cta .buy-cta-btn,
+.buy-cta .buy-cta-btn:visited {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  padding: 13px 24px;
+  border-radius: 999px;
+  background: var(--navy);
+  color: #fff;
+  font-weight: 800;
+  font-size: 0.95rem;
+  line-height: 1.3;
+  text-decoration: none;
+  white-space: nowrap;
+  box-shadow: 0 8px 18px rgba(27, 42, 74, 0.18);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.15s ease;
+}
+
+.buy-cta .buy-cta-btn:hover,
+.buy-cta .buy-cta-btn:focus-visible {
+  color: #fff;
+  background: var(--navy-2);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 22px rgba(27, 42, 74, 0.22);
+}
+
+.buy-cta .buy-cta-note {
+  flex: 1 1 100%;
+  margin: 0;
+  padding-top: 10px;
+  border-top: 1px dashed #e3d2ab;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  color: var(--muted);
+}
+
 /* 수식 상자 */
 .formula {
   margin: 1.4em 0;
@@ -1072,6 +1167,21 @@ figcaption {
   .callout,
   .notice-box {
     padding: 14px 16px;
+  }
+
+  .buy-cta {
+    padding: 16px 18px;
+  }
+
+  .buy-cta-actions {
+    flex: 1 1 100%;
+  }
+
+  .buy-cta .buy-cta-btn,
+  .buy-cta .buy-cta-btn:visited {
+    width: 100%;
+    white-space: normal;
+    text-align: center;
   }
 
   .compare-grid {
